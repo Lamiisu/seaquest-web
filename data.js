@@ -1,123 +1,132 @@
 // Data 9 hewan terumbu karang. id & slug harus sama dengan Unity:
 //   id   = AnimalInfo.id          (nama file model: models/<id>.glb, gambar: images/<id>.png)
 //   slug = AnimalInfo.webPath tanpa "#" (alamat halaman: index.html#<slug>)
-// Teks di bawah masih ringkasan umum: samakan dengan teks buku di Figma.
+// Teks diambil dari buku "Mengenal Kehidupan di Terumbu Karang" (Figma, halaman 02-10).
 window.SEAQUEST_ANIMALS = [
   {
     id: "ikan_badut", slug: "ikan-badut", page: 2,
     name: "Ikan Badut", latin: "Amphiprion ocellaris", emoji: "🐠", color: "#FF7A1A",
+    tagline: "Aku ikan badut, bukan badut beneran ya!",
     info: {
-      ciri: "Tubuhnya oranye cerah dengan tiga garis putih bertepi hitam. Panjangnya hanya sekitar 8–11 cm, kira-kira sebesar jari tangan orang dewasa.",
-      rumah: "Tinggal di antara tentakel anemon laut di terumbu karang yang hangat, termasuk di perairan Indonesia.",
-      makanan: "Plankton kecil, alga, dan sisa makanan anemon.",
-      peran: "Menjaga anemon tetap bersih dan mengusir ikan yang suka memakan anemon. Anemon pun melindunginya. Mereka saling menolong!",
-      tahukah: "Lendir di tubuh ikan badut membuatnya tidak tersengat anemon. Semua ikan badut lahir jantan, dan yang paling besar di kelompoknya bisa berubah menjadi betina."
+      ciri: "Tubuh oranye cerah dengan tiga garis putih berbingkai hitam. Panjangnya sekitar 8–11 cm.",
+      rumah: "Perairan hangat terumbu karang. Berlindung di antara tentakel anemon laut.",
+      makanan: "Alga, plankton kecil, dan sisa makanan di sekitar anemon.",
+      peran: "Membersihkan anemon dari parasit, dan kotorannya jadi pupuk bagi anemon.",
+      tahukah: "Semua ikan badut lahir sebagai jantan. Kalau betina pemimpin kelompok mati, jantan terbesar berubah jadi betina!"
     },
-    quiz: { q: "Di mana ikan badut tinggal?", options: ["Di dalam cangkang kerang", "Di antara tentakel anemon laut", "Di pasir pantai"], answer: 1 }
+    quiz: { q: "Di mana ikan badut berlindung?", options: ["Di dalam cangkang kerang", "Di antara tentakel anemon laut", "Di pasir pantai"], answer: 1 }
   },
   {
     id: "ikan_kakatua", slug: "ikan-kakatua", page: 3,
     name: "Ikan Kakatua", latin: "Famili Scaridae", emoji: "🐟", color: "#2EC4B6",
+    tagline: "Gigiku nyatu kayak paruh, gemes kan?",
     info: {
-      ciri: "Warnanya cerah: biru, hijau, dan merah muda. Giginya menyatu membentuk paruh seperti burung kakatua.",
-      rumah: "Berenang di terumbu karang dangkal di laut tropis.",
-      makanan: "Alga yang tumbuh menempel di permukaan karang.",
-      peran: "Dengan memakan alga, ikan kakatua menjaga karang agar tidak tertutup alga sehingga karang bisa tumbuh.",
-      tahukah: "Saat mengerik alga, ikan kakatua ikut menggigit karang. Sisa karang yang dikeluarkannya menjadi pasir putih yang halus. Beberapa jenis tidur di dalam selimut lendir buatannya sendiri!"
+      ciri: "Gigi menyatu seperti paruh burung kakatua. Sisiknya berwarna biru, hijau, dan merah muda.",
+      rumah: "Terumbu karang tropis perairan dangkal di Indo-Pasifik dan Karibia.",
+      makanan: "Alga yang tumbuh di karang, dikerik dengan paruhnya yang kuat.",
+      peran: "Menjaga karang dari alga berlebih. Kotorannya jadi pasir putih halus di pantai.",
+      tahukah: "Beberapa ikan kakatua bikin “kantong tidur” dari lendir saat malam hari buat melindungi diri dari pemangsa."
     },
-    quiz: { q: "Gigi ikan kakatua berbentuk seperti apa?", options: ["Paruh burung", "Gergaji", "Jarum"], answer: 0 }
+    quiz: { q: "Kotoran ikan kakatua berubah menjadi apa?", options: ["Batu karang", "Pasir putih halus di pantai", "Air laut"], answer: 1 }
   },
   {
     id: "ikan_kupu_kupu", slug: "ikan-kupu-kupu", page: 4,
     name: "Ikan Kupu-Kupu", latin: "Famili Chaetodontidae", emoji: "🐠", color: "#FFD23F",
+    tagline: "Setia banget, kami couple goals!",
     info: {
-      ciri: "Tubuhnya pipih dan bundar, sering berwarna kuning dengan garis hitam. Moncongnya kecil dan runcing.",
-      rumah: "Terumbu karang dangkal yang airnya jernih. Banyak yang hidup berpasangan.",
-      makanan: "Polip karang, cacing kecil, dan hewan-hewan mungil di sela karang.",
-      peran: "Menjadi tanda kesehatan terumbu. Kalau banyak ikan kupu-kupu, biasanya karangnya sehat.",
-      tahukah: "Banyak ikan kupu-kupu punya bintik mirip mata di dekat ekor. Pemangsa jadi bingung mana kepala dan mana ekornya."
+      ciri: "Tubuh pipih dan bulat, berwarna kuning cerah. Ada bintik seperti mata dekat ekor.",
+      rumah: "Terumbu karang tropis perairan dangkal. Sering terlihat berenang berpasangan.",
+      makanan: "Polip karang, cacing kecil, dan plankton.",
+      peran: "Penanda kesehatan terumbu karang. Jumlahnya menurun saat karang rusak.",
+      tahukah: "Bintik mirip mata di dekat ekornya mengelabui pemangsa supaya salah menyerang bagian tubuh yang tidak berbahaya."
     },
-    quiz: { q: "Apa gunanya bintik mirip mata di dekat ekor ikan kupu-kupu?", options: ["Untuk melihat ke belakang", "Mengecoh pemangsa", "Menarik makanan"], answer: 1 }
+    quiz: { q: "Apa gunanya bintik mirip mata di dekat ekor ikan kupu-kupu?", options: ["Untuk melihat ke belakang", "Mengelabui pemangsa", "Menarik makanan"], answer: 1 }
   },
   {
     id: "penyu_hijau", slug: "penyu-hijau", page: 5,
     name: "Penyu Hijau", latin: "Chelonia mydas", emoji: "🐢", color: "#6A994E",
+    tagline: "Slow living is my lifestyle~",
     info: {
-      ciri: "Cangkangnya keras dan bisa lebih dari 1 meter. Kakinya berbentuk sirip seperti dayung untuk berenang.",
-      rumah: "Lautan tropis, padang lamun, dan terumbu karang. Penyu betina bertelur di pantai berpasir, misalnya di Kepulauan Derawan.",
-      makanan: "Penyu hijau dewasa memakan lamun dan alga.",
-      peran: "Seperti memotong rumput, penyu menjaga padang lamun tetap pendek dan sehat. Padang lamun menjadi tempat tinggal banyak hewan kecil.",
-      tahukah: "Namanya berasal dari lemak di bawah cangkangnya yang berwarna kehijauan. Penyu hijau terancam punah, jadi jangan membeli telur atau hiasan dari penyu."
+      ciri: "Tempurung halus berwarna cokelat zaitun dan sirip depan besar seperti dayung.",
+      rumah: "Laut tropis, padang lamun, dan terumbu karang. Bertelur di pantai berpasir.",
+      makanan: "Dewasa memakan lamun dan alga. Anak penyu juga memakan hewan kecil.",
+      peran: "Merumput lamun supaya padang lamun tetap sehat dan subur.",
+      tahukah: "Penyu betina balik ke pantai tempat ia menetas untuk bertelur. Disebut “hijau” karena warna lemaknya, bukan tempurungnya."
     },
-    quiz: { q: "Dari mana nama \"penyu hijau\" berasal?", options: ["Warna cangkangnya", "Warna lemak di bawah cangkangnya", "Warna matanya"], answer: 1 }
+    quiz: { q: "Kenapa disebut penyu \"hijau\"?", options: ["Karena warna tempurungnya", "Karena warna lemaknya", "Karena suka makan daun"], answer: 1 }
   },
   {
     id: "bintang_laut", slug: "bintang-laut", page: 6,
     name: "Bintang Laut", latin: "Kelas Asteroidea", emoji: "⭐", color: "#F4743B",
+    tagline: "Lengan putus? Santai, tumbuh lagi kok!",
     info: {
-      ciri: "Umumnya punya lima lengan. Di bawah lengannya ada ratusan kaki tabung kecil untuk berjalan. Ada mata sederhana di ujung tiap lengan.",
-      rumah: "Dasar laut, terumbu karang, dan bebatuan.",
-      makanan: "Kerang, siput, dan hewan kecil lain. Ada satu jenis, bintang laut mahkota duri, yang memakan karang.",
-      peran: "Sebagai pemangsa, bintang laut menjaga jumlah kerang dan siput tetap seimbang.",
-      tahukah: "Bintang laut bisa menumbuhkan kembali lengannya yang putus. Saat makan, ia bisa mengeluarkan perutnya dari tubuh!"
+      ciri: "Tubuh berbentuk bintang dengan lima lengan atau lebih. Ribuan kaki tabung kecil ada di bawah lengannya.",
+      rumah: "Dasar laut, celah batu, dan karang dangkal hingga laut dalam.",
+      makanan: "Kerang, siput, dan hewan kecil. Beberapa jenis juga memakan alga dan bangkai.",
+      peran: "Menjaga jumlah kerang dan siput tetap seimbang, serta ikut membersihkan dasar laut.",
+      tahukah: "Bintang laut nggak punya otak maupun darah, dan bisa menumbuhkan kembali lengannya yang putus!"
     },
     quiz: { q: "Apa yang terjadi jika lengan bintang laut putus?", options: ["Bintang laut mati", "Lengannya bisa tumbuh lagi", "Berubah menjadi ikan"], answer: 1 }
   },
   {
     id: "gurita", slug: "gurita", page: 7,
     name: "Gurita", latin: "Ordo Octopoda", emoji: "🐙", color: "#D9534F",
+    tagline: "3 jantung, 8 tangan, anti gabut!",
     info: {
-      ciri: "Punya delapan lengan dengan alat pengisap. Tubuhnya lunak tanpa tulang, jadi bisa masuk ke celah sempit. Kulitnya bisa berubah warna.",
-      rumah: "Celah-celah karang dan bebatuan di dasar laut.",
-      makanan: "Kepiting, udang, kerang, dan ikan kecil.",
-      peran: "Menjadi pemangsa sekaligus makanan bagi hewan yang lebih besar, sehingga rantai makanan tetap seimbang.",
-      tahukah: "Gurita punya tiga jantung dan darahnya berwarna biru. Jika terancam, ia menyemprotkan tinta. Gurita mimik dari perairan Indonesia bisa meniru bentuk hewan lain!"
+      ciri: "Delapan lengan dengan pengisap dan tubuh lunak tanpa tulang. Punya tiga jantung dan darah biru.",
+      rumah: "Celah batu dan gua kecil di terumbu karang yang dijadikan sarang.",
+      makanan: "Kepiting, udang, dan kerang kecil.",
+      peran: "Mengendalikan jumlah kepiting dan udang, sekaligus jadi makanan hewan laut yang lebih besar.",
+      tahukah: "Gurita bisa mengubah warna dan tekstur kulitnya dalam sekejap untuk bersembunyi, dan cerdas banget!"
     },
     quiz: { q: "Berapa jumlah jantung gurita?", options: ["Satu", "Dua", "Tiga"], answer: 2 }
   },
   {
     id: "kuda_laut", slug: "kuda-laut", page: 8,
     name: "Kuda Laut", latin: "Genus Hippocampus", emoji: "🌊", color: "#F2A541",
+    tagline: "Di sini yang hamil bapaknya, lho!",
     info: {
-      ciri: "Kepalanya mirip kepala kuda. Ia berenang tegak, dan ekornya bisa menggenggam seperti tangan.",
-      rumah: "Padang lamun, terumbu karang, dan hutan bakau. Ekornya dikaitkan ke lamun atau karang agar tidak hanyut.",
-      makanan: "Udang kecil dan plankton yang diisap dengan moncongnya. Kuda laut tidak punya gigi.",
-      peran: "Memakan hewan-hewan kecil sehingga jumlahnya tidak berlebihan.",
-      tahukah: "Pada kuda laut, yang mengandung dan melahirkan bayi adalah kuda laut jantan! Kuda laut juga perenang yang sangat lambat."
+      ciri: "Kepala mirip kuda, ekor melingkar yang bisa memegang, dan tubuh berlapis lempeng tulang. Berenang tegak.",
+      rumah: "Padang lamun, hutan bakau, dan terumbu karang dangkal.",
+      makanan: "Udang kecil dan plankton yang dihisap lewat moncongnya yang panjang.",
+      peran: "Pemangsa plankton kecil. Kehadirannya menandakan lamun dan terumbu masih sehat.",
+      tahukah: "Pada kuda laut, justru sang ayah yang mengandung telur dan melahirkan anak-anaknya!"
     },
-    quiz: { q: "Siapa yang mengandung bayi kuda laut?", options: ["Kuda laut betina", "Kuda laut jantan", "Anemon laut"], answer: 1 }
+    quiz: { q: "Siapa yang mengandung telur kuda laut?", options: ["Kuda laut betina", "Kuda laut jantan (sang ayah)", "Anemon laut"], answer: 1 }
   },
   {
     id: "anemon_laut", slug: "anemon-laut", page: 9,
     name: "Anemon Laut", latin: "Ordo Actiniaria", emoji: "🪸", color: "#C77DFF",
+    tagline: "Rumahku open house buat ikan badut!",
     info: {
-      ciri: "Terlihat seperti bunga, tetapi anemon adalah hewan! Tubuhnya berbentuk tabung dengan banyak tentakel bersengat.",
-      rumah: "Menempel di batu atau karang. Anemon bisa bergeser pelan-pelan.",
-      makanan: "Ikan kecil, udang, dan plankton yang tersengat tentakelnya. Alga kecil di tubuhnya juga memberinya makanan.",
-      peran: "Menjadi rumah yang aman bagi ikan badut dan hewan kecil lain.",
-      tahukah: "Anemon laut masih bersaudara dengan ubur-ubur dan karang."
+      ciri: "Tubuh seperti tabung dengan banyak tentakel berwarna-warni yang memiliki sel penyengat.",
+      rumah: "Menempel pada karang atau batu di terumbu karang dangkal.",
+      makanan: "Plankton, ikan kecil, dan udang. Juga dapat energi dari alga yang hidup di tubuhnya.",
+      peran: "Jadi rumah dan tempat berlindung bagi ikan badut dan udang kecil.",
+      tahukah: "Ikan badut kebal sengatan anemon karena tubuhnya dilapisi lendir pelindung khusus."
     },
-    quiz: { q: "Anemon laut termasuk apa?", options: ["Tumbuhan", "Hewan", "Batu"], answer: 1 }
+    quiz: { q: "Kenapa ikan badut tidak tersengat anemon?", options: ["Karena tubuhnya dilapisi lendir pelindung", "Karena anemon tidak punya sengat", "Karena ikan badut berenang cepat"], answer: 0 }
   },
   {
     id: "kerang_raksasa", slug: "kerang-raksasa", page: 10,
     name: "Kerang Raksasa", latin: "Tridacna gigas", emoji: "🦪", color: "#4D96FF",
+    tagline: "Gede-gede gini aku ramah, kok!",
     info: {
-      ciri: "Kerang terbesar di dunia. Panjangnya bisa lebih dari 1 meter dan beratnya lebih dari 200 kg. Bagian lunaknya berwarna-warni.",
-      rumah: "Terumbu karang dangkal di Samudra Hindia dan Pasifik, termasuk Indonesia.",
-      makanan: "Mendapat makanan dari alga kecil yang hidup di tubuhnya, dan menyaring plankton dari air.",
-      peran: "Menyaring dan membersihkan air laut, serta menjadi tempat berlindung hewan kecil.",
-      tahukah: "Kerang raksasa bisa hidup lebih dari 100 tahun! Di Indonesia, kerang raksasa adalah hewan yang dilindungi."
+      ciri: "Cangkang besar bergelombang dengan tepi mantel berwarna-warni. Panjangnya bisa lebih dari 1 meter.",
+      rumah: "Menempel di dasar terumbu karang dangkal di perairan Indo-Pasifik.",
+      makanan: "Menyaring plankton dari air dan dapat energi dari alga di dalam mantelnya.",
+      peran: "Menyaring air laut agar jernih. Cangkangnya jadi tempat berlindung hewan kecil.",
+      tahukah: "Kerang raksasa bisa hidup lebih dari 100 tahun dan merupakan kerang terbesar di dunia!"
     },
-    quiz: { q: "Bagaimana kerang raksasa mendapat makanan?", options: ["Berburu ikan", "Dari alga di tubuhnya dan menyaring plankton", "Memakan pasir"], answer: 1 }
+    quiz: { q: "Berapa lama kerang raksasa bisa hidup?", options: ["Sekitar 1 tahun", "Lebih dari 100 tahun", "Sekitar 10 hari"], answer: 1 }
   }
 ];
 
-// Permainan "Siapa Makan Apa?": pasangan hewan → makanan.
+// Permainan "Siapa Makan Apa?": pasangan hewan → makanan (sesuai kartu Makanan Favorit di buku).
 window.SEAQUEST_FOOD = [
   { id: "penyu_hijau", food: "Lamun dan alga" },
-  { id: "gurita", food: "Kepiting dan udang" },
-  { id: "ikan_kakatua", food: "Alga di karang" },
+  { id: "gurita", food: "Kepiting, udang, dan kerang kecil" },
+  { id: "ikan_kakatua", food: "Alga yang tumbuh di karang" },
   { id: "kuda_laut", food: "Udang kecil dan plankton" },
-  { id: "bintang_laut", food: "Kerang dan siput" }
+  { id: "ikan_kupu_kupu", food: "Polip karang dan cacing kecil" }
 ];
