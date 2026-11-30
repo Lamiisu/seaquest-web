@@ -8,7 +8,7 @@
 
   const TABS = [
     { key: "ciri", label: "Ciri Fisik", icon: "🔍" },
-    { key: "rumah", label: "Rumahnya", icon: "🏠" },
+    { key: "rumah", label: "Rumahnya (Habitat)", icon: "🏠" },
     { key: "makanan", label: "Makanan Favorit", icon: "🍽️" },
     { key: "peran", label: "Peran di Ekosistem", icon: "🌱" },
     { key: "tahukah", label: "Tahukah Kamu?", icon: "💡" }
@@ -105,6 +105,7 @@
             <span class="page-tag">Halaman ${String(a.page).padStart(2, "0")} buku</span>
             <h1>${a.name}</h1>
             <p class="latin">${a.latin}</p>
+            ${a.tagline ? `<p class="tagline">“${a.tagline}”</p>` : ""}
           </div>
 
           <div class="tabs" role="tablist" aria-label="Informasi ${a.name}">
