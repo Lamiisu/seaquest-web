@@ -1,39 +1,34 @@
-# SeaQuest Web — web interaktif pendamping aplikasi AR
+# SeaQuest Web
 
-Web statis (HTML, CSS, JS biasa, tanpa build). Isinya:
+Web interaktif pendamping buku dan aplikasi AR *Mengenal Kehidupan di Terumbu Karang*. Web ini dibuat untuk tugas mata kuliah Pemrograman Perangkat Bergerak Multimedia di Telkom University. Sasarannya siswa sekolah dasar.
 
-- **Beranda**: 9 kartu hewan + bilah koleksi "x / 9 hewan dikenal" (tersimpan di browser).
-- **Halaman hewan** (`index.html#ikan-badut`, dst.): model 3D yang bisa diputar, 5 tab sesuai buku
-  (Ciri Fisik, Rumahnya, Makanan Favorit, Peran di Ekosistem, Tahukah Kamu?), dan satu soal.
-  Jawaban benar memberi stempel koleksi. Tombol **Lihat di AR** muncul di HP Android bila model ada.
-- **Kuis** (`#kuis`): 9 soal acak dengan nilai akhir.
-- **Permainan** (`#cocokkan`): "Siapa Makan Apa?", mencocokkan hewan dengan makanannya.
+Alamat: https://lamiisu.github.io/seaquest-web
 
-Aplikasi Unity membuka halaman hewan langsung lewat alamat `WebBaseUrl/#<slug>`.
+## Isi
 
-## Melengkapi isi
+Web ini membahas sembilan hewan terumbu karang yang ada di buku: ikan badut, ikan kakatua, ikan kupu-kupu, penyu hijau, bintang laut, gurita, kuda laut, anemon laut, dan kerang raksasa. Setiap hewan punya halaman sendiri. Informasinya dibagi ke lima bagian seperti di buku (ciri fisik, rumah, makanan favorit, peran di ekosistem, dan fakta menarik), lalu ditutup satu soal. Jawaban yang benar menambah koleksi stempel di beranda.
 
-| Yang ditambahkan | Tempat | Catatan |
-|---|---|---|
-| Model 3D | `models/<id>.glb` | File GLB Hunyuan3D yang sama dengan di Unity, mis. `models/ikan_badut.glb` |
-| Gambar hewan | `images/<id>.png` | Ekspor ilustrasi dari Figma. Selama belum ada, dipakai emoji |
-| Teks | `data.js` | Masih ringkasan umum: samakan dengan teks buku |
+Selain halaman hewan, ada kuis sembilan soal dan permainan mencocokkan hewan dengan makanannya. Kalau model 3D sudah tersedia di folder `models/`, halaman hewan menampilkannya dan bisa dibuka dalam mode AR di ponsel Android.
 
-`id` dan `slug` di `data.js` harus tetap sama dengan aset hewan di Unity.
+Aplikasi AR SeaQuest membuka halaman hewan langsung setelah halaman bukunya dipindai, misalnya `#ikan-badut` atau `#penyu-hijau`.
 
-## Mencoba di komputer
+## Struktur
 
-```powershell
-python -m http.server 8770 --directory D:\Claude\SeaQuestWeb
+| File | Isi |
+|---|---|
+| `index.html` | Kerangka halaman |
+| `style.css` | Tampilan |
+| `app.js` | Navigasi, kuis, dan permainan |
+| `data.js` | Teks dan soal untuk tiap hewan |
+| `models/` | Model 3D (`<id>.glb`) |
+| `images/` | Gambar hewan (`<id>.png`) |
+
+Web ini tidak memakai framework atau proses build. Model 3D ditampilkan dengan [model-viewer](https://modelviewer.dev), dan fontnya Chewy serta Nunito dari Google Fonts.
+
+## Menjalankan di komputer
+
+```
+python -m http.server 8770
 ```
 
-Lalu buka http://localhost:8770. Jangan membuka `index.html` dengan klik dua kali: model 3D tidak bisa dimuat dari `file://`.
-
-## Meng-online-kan (gratis)
-
-**GitHub Pages:** buat repository publik, unggah semua isi folder ini, lalu
-Settings → Pages → Branch `main` / root → Save. Alamatnya menjadi `https://<username>.github.io/<nama-repo>`.
-
-**Netlify Drop:** buka https://app.netlify.com/drop, lalu seret folder ini ke halaman tersebut.
-
-Salin alamatnya ke `Web Base Url` di `Assets/_Project/Resources/AppConfig.asset` (proyek Unity), lalu build ulang APK.
+Jalankan dari folder ini, lalu buka http://localhost:8770. Model 3D tidak bisa dimuat kalau `index.html` dibuka langsung dari file.
