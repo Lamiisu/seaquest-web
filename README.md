@@ -1,6 +1,6 @@
 # SeaQuest Web
 
-Web interaktif pendamping buku dan aplikasi AR *Mengenal Kehidupan di Terumbu Karang*. Web ini dibuat untuk tugas mata kuliah Pemrograman Perangkat Bergerak Multimedia di Telkom University. Sasarannya siswa sekolah dasar.
+Web interaktif pendamping buku dan aplikasi AR *Mengenal Kehidupan di Terumbu Karang*. Web ini dibuat untuk tugas mata kuliah Pemrograman Perangkat Bergerak Multimedia dan Augmentasi Realits di Telkom University. Sasarannya siswa sekolah dasar.
 
 Alamat: https://lamiisu.github.io/seaquest-web
 
@@ -23,7 +23,7 @@ Aplikasi AR SeaQuest membuka halaman hewan langsung setelah halaman bukunya dipi
 | `models/` | Model 3D (`<id>.glb`) |
 | `images/` | Gambar hewan (`<id>.png`) |
 
-Web ini tidak memakai framework atau proses build. Model 3D ditampilkan dengan [model-viewer](https://modelviewer.dev), dan fontnya Chewy serta Nunito dari Google Fonts.
+Model 3D ditampilkan dengan [model-viewer](https://modelviewer.dev), dan fontnya Chewy serta Nunito dari Google Fonts.
 
 ## Menjalankan di komputer
 
