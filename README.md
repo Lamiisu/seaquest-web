@@ -24,11 +24,3 @@ Aplikasi AR SeaQuest membuka halaman hewan langsung setelah halaman bukunya dipi
 | `images/` | Gambar hewan (`<id>.png`) |
 
 Web ini tidak memakai framework atau proses build. Model 3D ditampilkan dengan [model-viewer](https://modelviewer.dev), dan fontnya Chewy serta Nunito dari Google Fonts.
-
-## Menjalankan di komputer
-
-```
-python -m http.server 8770
-```
-
-Jalankan dari folder ini, lalu buka http://localhost:8770. Model 3D tidak bisa dimuat kalau `index.html` dibuka langsung dari file.
